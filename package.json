@@ -1,0 +1,17 @@
+{
+  "name": "partnumber-scanner",
+  "version": "1.0.0",
+  "description": "WinCC OA Part Number Scanner with OCR",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["winccoa", "ocr", "scanner"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "winccoa-manager": "file:C:/Program Files/Siemens/WinCC_OA/3.21/javascript/winccoa-manager",
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  }
+}
