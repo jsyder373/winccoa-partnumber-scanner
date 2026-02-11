@@ -26,7 +26,7 @@ npm install
 
 ```ctrl
 // In GEDI or via CTRL script
-dpCreate("PartNumber", "_TextVar");
+dpCreate("PN1.VALUE", "_TextVar");
 ```
 
 ### 3. Start Application
